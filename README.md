@@ -27,12 +27,14 @@ users tablosuna bir yönetici ekleyin. password_hash sütununa PHP'nin password_
 Yerelde çalıştırmak için .htaccess içindeki yönlendirme satırlarını kaldırın.
 Tarayıcıda http://localhost/librio adresini açın.
 Ekran Görüntüleri
-<img width="1920" height="1080" alt="Ekran Görüntüsü (170)" src="https://github.com/user-attachments/assets/eed87ebd-7f37-4f83-9978-d56ffd1f74c0" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (172)" src="https://github.com/user-attachments/assets/ae5efba4-aeb0-4464-91aa-ccfaba99545d" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (173)" src="https://github.com/user-attachments/assets/bf9647ab-e2ff-4f08-82e5-0049e9e37d8c" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (171)" src="https://github.com/user-attachments/assets/863544db-d5af-4855-972e-33f834317bf2" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (174)" src="https://github.com/user-attachments/assets/8d8a7d85-ee45-4f28-8f6b-ce94258f0848" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (175)" src="https://github.com/user-attachments/assets/10a544bd-76e6-4997-ad55-6b938681781b" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (176)" src="https://github.com/user-attachments/assets/71cd4b20-bec9-4996-b317-80faa0cb71e5" />
-<img width="1920" height="1080" alt="Ekran Görüntüsü (177)" src="https://github.com/user-attachments/assets/f5d1ac65-6579-4fe9-9129-c2247b890044" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (250)" src="https://github.com/user-attachments/assets/cd93dfcf-3cc7-45c2-a265-2469f6939d40" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (251)" src="https://github.com/user-attachments/assets/c29023f8-b338-46aa-91bc-234800861170" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (252)" src="https://github.com/user-attachments/assets/3679c6e9-2aab-45ea-a8dc-7e4dcb7f852d" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (253)" src="https://github.com/user-attachments/assets/8a913bf6-f2c8-4d7d-bbf0-1e77fafc751f" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (254)" src="https://github.com/user-attachments/assets/02a0d430-db0f-4acf-a8ee-54ebd3e1db04" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (255)" src="https://github.com/user-attachments/assets/4e7fa005-2549-4d8d-bb75-9be7f2a690ba" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (256)" src="https://github.com/user-attachments/assets/ef4ea8c4-e756-433f-abb8-b50ae17fa4f1" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (257)" src="https://github.com/user-attachments/assets/fdf1ab3f-f2b7-4025-8edb-00bdf5226b8d" />
+<img width="1920" height="1080" alt="Ekran Görüntüsü (258)" src="https://github.com/user-attachments/assets/0aa3bda0-cae4-4e14-ad3b-813d65f47327" />
+
 
